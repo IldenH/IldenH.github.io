@@ -17,7 +17,33 @@
   --base0F: #d65d0e;
 }
 
-body {
+html {
   background-color: var(--base00);
   color: var(--base06);
+}
+
+nav {
+  display: flex;
+  align-items: center;
+  font-size: 2rem;
+  padding: 1rem;
+  background-color: var(--base01);
+
+  #name {
+    padding-left: 1rem;
+  }
+}
+
+a {
+  color: var(--base0D);
+  padding: 1rem;
+  font-size: 2rem;
+}
+
+.links {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: row;
+  padding: 1rem;
 }
